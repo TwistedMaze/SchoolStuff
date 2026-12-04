@@ -27,6 +27,7 @@ decks=(
   "2627/slides e atividades/9ºano/9ano_OrganizacaoInformacao.md"
   "2627/slides e atividades/9ºano/9ano_DispositivosMoveis.md"
   "2627/slides e atividades/9ºano/9ano_intro_projeto1.md"
+  "2627/slides e atividades/9ºano/9ano_metodos_pesquisa.md"
 )
 
 rm -rf "$out"
