@@ -16,8 +16,8 @@ mdc: true
 |---|---|---|
 | **0. Delimitar** | Transformas um interesse numa questão concreta | Tema e questão aprovados |
 | **1. Pesquisar** | Encontras e escolhes informação | Ficha de pesquisa |
-| **2. Planear e propor** | Defines o produto digital e **apresentas a proposta** | Esboço + apresentação da proposta |
-| **3. Produzir** | Constróis, testas e melhoras | O teu produto digital |
+| **2. Planear e propor** | Defines a app e **apresentas a proposta** | Esboço dos ecrãs + apresentação da proposta |
+| **3. Produzir** | Constróis, testas e melhoras | A tua app |
 | **4. Apresentar** | Mostras o resultado e explicas as tuas decisões | Apresentação final e defesa oral |
 
 ---
@@ -42,7 +42,7 @@ quando **a etapa atual tem entregável**.
 - Partes de um interesse grande (ex.: «Desporto») até algo concreto
 - Terminas com **uma questão de investigação** numa frase
 - Verificas se é possível: consigo explicar? encontro fontes? dá para fazer a tempo?
-- Verificas se pode dar origem a **um produto digital interessante**: o que gostarias de mostrar, explicar ou permitir fazer?
+- Verificas se pode dar origem a **uma app**: quem a vai usar e que problema resolve?
 
 **Entregável:** tema e questão aprovados
 
@@ -64,12 +64,13 @@ quando **a etapa atual tem entregável**.
 
 **Pergunta:** o que vamos fazer, e porquê?
 
-- Defines **que produto digital** vais criar e **para quem**
+- Defines **que problema da vida de alguém** a tua app resolve
+- Defines **quem** vai usá-la e **o que precisa de fazer** nela
 - Escolhes o que fica e o que não cabe
-- Desenhas o produto **antes** de abrir a ferramenta
+- Desenhas os ecrãs **antes** de abrir o App Inventor ou o Kodular
 - **Apresentas a proposta à turma**, antes de construíres
 
-**Entregável:** esboço do produto + apresentação da proposta
+**Entregável:** esboço dos ecrãs + apresentação da proposta
 
 ---
 
@@ -82,25 +83,25 @@ Antes de construir, o grupo explica **o que vai fazer e porquê**.
 | **1. O que nos propomos trabalhar** | Qual é o nosso tema e a nossa questão? |
 | **2. Porquê** | Porque escolhemos este tema? Porque é importante ou interessante? |
 | **3. Com que informação** | O que já descobrimos? Em que fontes nos baseamos? |
-| **4. O que vamos fazer** | Que produto digital vamos criar, para quem, e como vai ser (esboço)? |
+| **4. O que vamos fazer** | Que app vamos criar, para quem, e como vai ser (esboço dos ecrãs)? |
 
 ---
 
 ## Etapa 3 · Produzir
 
-**Pergunta:** o produto funciona e está bem acabado?
+**Pergunta:** a app funciona e resolve o problema de quem a usa?
 
-- Constróis o produto digital, seguindo o esboço da proposta
+- Constróis a app no **App Inventor** ou no **Kodular**, seguindo o esboço da proposta
 - Testas e corriges
 - Há **pontos de controlo** pelo caminho:
 
 | Ponto de controlo | Verifica-se |
 |---|---|
-| 1 | Estrutura do produto |
-| 2 | Funcionamento |
-| 3 | Acabamento e qualidade |
+| 1 | Estrutura da app (ecrãs e navegação) |
+| 2 | Funcionamento (os botões e as funções fazem o que devem) |
+| 3 | Acabamento e qualidade (testada, clara e fácil de usar) |
 
-**Entregável:** produto digital
+**Entregável:** app
 
 ---
 
@@ -108,7 +109,7 @@ Antes de construir, o grupo explica **o que vai fazer e porquê**.
 
 **Pergunta:** consigo mostrar o que fiz e explicar as minhas escolhas?
 
-- Demonstras o produto final
+- Demonstras a app final a funcionar
 - Justificas as decisões que tomaste desde a proposta
 - Respondes a perguntas
 

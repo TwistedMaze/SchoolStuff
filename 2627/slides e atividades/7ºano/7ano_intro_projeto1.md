@@ -65,7 +65,7 @@ quando **a etapa atual tem entregável**.
 **Pergunta:** o que vamos fazer, e porquê?
 
 - Escolhes o que fica no cartaz e o que não cabe
-- Desenhas o cartaz **antes** de abrir a ferramenta: onde vai o título, a imagem e o texto?
+- Desenhas o cartaz **antes** de abrir o GIMP: onde vai o título, a imagem e o texto?
 - **Apresentas a proposta à turma**, antes de construíres
 
 **Entregável:** esboço do cartaz + apresentação da proposta
@@ -89,7 +89,7 @@ Antes de construir, o grupo explica **o que vai fazer e porquê**.
 
 **Pergunta:** o cartaz comunica bem a ideia e está bem acabado?
 
-- Constróis o cartaz, seguindo o esboço da proposta
+- Constróis o cartaz no **GIMP**, seguindo o esboço da proposta
 - Testas e corriges: alguém que não conhece o tema percebe a ideia principal?
 - Há **pontos de controlo** pelo caminho:
 
